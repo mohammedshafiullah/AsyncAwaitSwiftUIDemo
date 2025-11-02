@@ -6,29 +6,6 @@
 import Foundation
 import UIKit
 import Combine
-//class StudentVM :ObservableObject
-//{
-//    @Published var students: [Student] = []
-//    private let studentServiceProtocalObj : StudentServiceProtocal
-//    init (studentServiceProtocalObj : StudentServiceProtocal)
-//    {
-//        self.studentServiceProtocalObj = studentServiceProtocalObj
-//    }
-//    func loadStudents(completion: @escaping (Bool) -> Void) {
-//        self.studentServiceProtocalObj.parseStudents { [weak self] result in
-//              switch result {
-//              case .success(let decoded):
-//                  self?.students = decoded
-//                  print("✅ Successfully parsed students.json")
-//                  completion(true)
-//
-//              case .failure(let error):
-//                  print("❌ Error parsing JSON: \(error.localizedDescription)")
-//                  completion(false)
-//              }
-//          }
-//      }
-//}
 
 @MainActor
 final class StudentVM_AW: ObservableObject {
