@@ -4,41 +4,8 @@
 //
 //  Created by mohammed Shafiullah on 02/11/25.
 //
-
 import Foundation
 import UIKit
-
-//protocol StudentServiceProtocal
-//{
-//    func parseStudents (completion:@escaping (Result<[Student] , Error>) -> Void)
-//}
-
-//class StudentService : StudentServiceProtocal {
-//    func parseStudents(completion: @escaping (Result<[Student], Error>) -> Void) {
-//            DispatchQueue.global(qos: .background).async {
-//                guard let url = Bundle.main.url(forResource: "Stud", withExtension: "json") else {
-//                    print("❌ Stud.json not found")
-//                    DispatchQueue.main.async {
-//                        completion(.failure(NSError(domain: "FileNotFound", code: 404)))
-//                    }
-//                    return
-//                }
-//                do {
-//                    let data = try Data(contentsOf: url)
-//                    let decoded = try JSONDecoder().decode([Student].self, from: data)
-//                    DispatchQueue.main.async {
-//                        completion(.success(decoded))
-//                    }
-//                } catch {
-//                    print("❌ Failed to decode JSON: \(error)")
-//                    DispatchQueue.main.async {
-//                        completion(.failure(error))
-//                    }
-//                }
-//            }
-//        }
-//}
-
 protocol StudentServiceProtocal_AW
 {
     func parseStudents() async throws -> [Student]

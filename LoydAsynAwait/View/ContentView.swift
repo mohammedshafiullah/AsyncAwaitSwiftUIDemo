@@ -17,7 +17,6 @@ struct ContentView: View
         NavigationView {
                  Group {
                      if isLoaded {
-                         //List(studentVM.students)
                          List(studentVM_AW.students_AW) { student in
                              VStack(alignment: .leading) {
                                  Text(student.name)
@@ -33,11 +32,6 @@ struct ContentView: View
                  }
                  .navigationTitle("Students")
              }
-//        .onAppear {
-//            studentVM.loadStudents { success in
-//                          isLoaded = success
-//                      }
-//        }
         .task { // 👈 async/await version of onAppear
             isLoaded = await studentVM_AW.loadStudents_AW()
                 }
